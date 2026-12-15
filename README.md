@@ -1,5 +1,6 @@
+My Portfolio
+
 <img width="2720" height="1530" alt="Gemini_Generated_Image_81agim81agim81ag (1)" src="https://github.com/user-attachments/assets/63f67326-bc57-4dc0-b0ee-0da17668a176" />
-# Zaid Malhas - Interactive 3D Craft Portfolio
 
 **Live Website:** https://zaid-malhas.github.io/My-Marketing-Portfolio-/
 
