@@ -1,6 +1,6 @@
 # Zaid Malhas - Interactive 3D Craft Portfolio
 
-**Live Website:** [https://zaid-malhas.github.io/Marketing-Portfolio-/](https://zaid-malhas.github.io/Marketing-Portfolio-/)
+**Live Website:** https://zaid-malhas.github.io/My-Marketing-Portfolio-/
 
 Interactive Animal Crossing inspired 3D sunset felt village portfolio for **Zaid Malhas** (Marketing & Communications Strategist in Brussels), built with React 19, Vite 6, Three.js / React Three Fiber, and GSAP.
 
@@ -25,6 +25,3 @@ npm run build
 npm run preview
 ```
 
-## Deploying to GitHub Pages
-
-This repository is configured with [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) to automatically build and deploy to GitHub Pages on every push to `main`.
