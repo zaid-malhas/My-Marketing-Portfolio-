@@ -4,7 +4,6 @@
 
 **Live Website:** https://zaid-malhas.github.io/My-Marketing-Portfolio-/
 
-Interactive Animal Crossing inspired 3D sunset felt village portfolio for **Zaid Malhas** (Marketing & Communications Strategist in Brussels), built with React 19, Vite 6, Three.js / React Three Fiber, and GSAP.
 
 ## Highlights
 
